@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+
+<html  dir="ltr" lang="sr-lt" xml:lang="sr-lt">
+<head>
+    <title>RCUBeLearning: Visoka ICT škola</title>
+    <link rel="shortcut icon" href="https://elearning.rcub.bg.ac.rs/moodle/theme/image.php/boost/theme/1680707760/favicon" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="moodle, RCUBeLearning: Visoka ICT škola" />
+<link rel="stylesheet" type="text/css" href="https://elearning.rcub.bg.ac.rs/moodle/theme/yui_combo.php?rollup/3.17.2/yui-moodlesimple-min.css" /><script id="firstthemesheet" type="text/css">/** Required in order to fix style inclusion problems in IE with YUI **/</script><link rel="stylesheet" type="text/css" href="https://elearning.rcub.bg.ac.rs/moodle/theme/styles.php/boost/1680707760/all" />
+<script type="text/javascript">
+//<![CDATA[
+var M = {}; M.yui = {};
+M.pageloadstarttime = new Date();
+M.cfg = {"wwwroot":"https:\/\/elearning.rcub.bg.ac.rs\/moodle","sesskey":"R7jXSHqYcE","themerev":"1680707760","slasharguments":1,"theme":"boost","iconsystemmodule":"core\/icon_system_fontawesome","jsrev":"1680707760","admin":"admin","svgicons":true,"usertimezone":"Evropa\/Beograd","contextid":177768};var yui1ConfigFn = function(me) {if(/-skin|reset|fonts|grids|base/.test(me.name)){me.type='css';me.path=me.path.replace(/\.js/,'.css');me.path=me.path.replace(/\/yui2-skin/,'/assets/skins/sam/yui2-skin')}};
+var yui2ConfigFn = function(me) {var parts=me.name.replace(/^moodle-/,'').split('-'),component=parts.shift(),module=parts[0],min='-min';if(/-(skin|core)$/.test(me.name)){parts.pop();me.type='css';min=''}
+if(module){var filename=parts.join('-');me.path=component+'/'+module+'/'+filename+min+'.'+me.type}else{me.path=component+'/'+component+'.'+me.type}};
+YUI_config = {"debug":false,"base":"https:\/\/elearning.rcub.bg.ac.rs\/moodle\/lib\/yuilib\/3.17.2\/","comboBase":"https:\/\/elearning.rcub.bg.ac.rs\/moodle\/theme\/yui_combo.php?","combine":true,"filter":null,"insertBefore":"firstthemesheet","groups":{"yui2":{"base":"https:\/\/elearning.rcub.bg.ac.rs\/moodle\/lib\/yuilib\/2in3\/2.9.0\/build\/","comboBase":"https:\/\/elearning.rcub.bg.ac.rs\/moodle\/theme\/yui_combo.php?","combine":true,"ext":false,"root":"2in3\/2.9.0\/build\/","patterns":{"yui2-":{"group":"yui2","configFn":yui1ConfigFn}}},"moodle":{"name":"moodle","base":"https:\/\/elearning.rcub.bg.ac.rs\/moodle\/theme\/yui_combo.php?m\/1680707760\/","combine":true,"comboBase":"https:\/\/elearning.rcub.bg.ac.rs\/moodle\/theme\/yui_combo.php?","ext":false,"root":"m\/1680707760\/","patterns":{"moodle-":{"group":"moodle","configFn":yui2ConfigFn}},"filter":null,"modules":{"moodle-core-dock":{"requires":["base","node","event-custom","event-mouseenter","event-resize","escape","moodle-core-dock-loader","moodle-core-event"]},"moodle-core-dock-loader":{"requires":["escape"]},"moodle-core-checknet":{"requires":["base-base","moodle-core-notification-alert","io-base"]},"moodle-core-dragdrop":{"requires":["base","node","io","dom","dd","event-key","event-focus","moodle-core-notification"]},"moodle-core-tooltip":{"requires":["base","node","io-base","moodle-core-notification-dialogue","json-parse","widget-position","widget-position-align","event-outside","cache-base"]},"moodle-core-event":{"requires":["event-custom"]},"moodle-core-maintenancemodetimer":{"requires":["base","node"]},"moodle-core-blocks":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification"]},"moodle-core-formchangechecker":{"requires":["base","event-focus","moodle-core-event"]},"moodle-core-handlebars":{"condition":{"trigger":"handlebars","when":"after"}},"moodle-core-notification":{"requires":["moodle-core-notification-dialogue","moodle-core-notification-alert","moodle-core-notification-confirm","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-core-notification-dialogue":{"requires":["base","node","panel","escape","event-key","dd-plugin","moodle-core-widget-focusafterclose","moodle-core-lockscroll"]},"moodle-core-notification-alert":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-confirm":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-exception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-ajaxexception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-actionmenu":{"requires":["base","event","node-event-simulate"]},"moodle-core-lockscroll":{"requires":["plugin","base-build"]},"moodle-core-languninstallconfirm":{"requires":["base","node","moodle-core-notification-confirm","moodle-core-notification-alert"]},"moodle-core-popuphelp":{"requires":["moodle-core-tooltip"]},"moodle-core-chooserdialogue":{"requires":["base","panel","moodle-core-notification"]},"moodle-core_availability-form":{"requires":["base","node","event","event-delegate","panel","moodle-core-notification-dialogue","json"]},"moodle-backup-backupselectall":{"requires":["node","event","node-event-simulate","anim"]},"moodle-backup-confirmcancel":{"requires":["node","node-event-simulate","moodle-core-notification-confirm"]},"moodle-course-util":{"requires":["node"],"use":["moodle-course-util-base"],"submodules":{"moodle-course-util-base":{},"moodle-course-util-section":{"requires":["node","moodle-course-util-base"]},"moodle-course-util-cm":{"requires":["node","moodle-course-util-base"]}}},"moodle-course-categoryexpander":{"requires":["node","event-key"]},"moodle-course-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-course-coursebase","moodle-course-util"]},"moodle-course-management":{"requires":["base","node","io-base","moodle-core-notification-exception","json-parse","dd-constrain","dd-proxy","dd-drop","dd-delegate","node-event-delegate"]},"moodle-course-formatchooser":{"requires":["base","node","node-event-simulate"]},"moodle-course-modchooser":{"requires":["moodle-core-chooserdialogue","moodle-course-coursebase"]},"moodle-form-passwordunmask":{"requires":[]},"moodle-form-shortforms":{"requires":["node","base","selector-css3","moodle-core-event"]},"moodle-form-dateselector":{"requires":["base","node","overlay","calendar"]},"moodle-form-showadvanced":{"requires":["node","base","selector-css3"]},"moodle-question-preview":{"requires":["base","dom","event-delegate","event-key","core_question_engine"]},"moodle-question-searchform":{"requires":["base","node"]},"moodle-question-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-question-qbankmanager":{"requires":["node","selector-css3"]},"moodle-availability_completion-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_date-form":{"requires":["base","node","event","io","moodle-core_availability-form"]},"moodle-availability_grade-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_group-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_grouping-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_profile-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-qtype_ddimageortext-dd":{"requires":["node","dd","dd-drop","dd-constrain"]},"moodle-qtype_ddimageortext-form":{"requires":["moodle-qtype_ddimageortext-dd","form_filepicker"]},"moodle-qtype_ddmarker-form":{"requires":["moodle-qtype_ddmarker-dd","form_filepicker","graphics","escape"]},"moodle-qtype_ddmarker-dd":{"requires":["node","event-resize","dd","dd-drop","dd-constrain","graphics"]},"moodle-qtype_ddwtos-dd":{"requires":["node","dd","dd-drop","dd-constrain"]},"moodle-mod_assign-history":{"requires":["node","transition"]},"moodle-mod_forum-subscriptiontoggle":{"requires":["base-base","io-base"]},"moodle-mod_quiz-util":{"requires":["node","moodle-core-actionmenu"],"use":["moodle-mod_quiz-util-base"],"submodules":{"moodle-mod_quiz-util-base":{},"moodle-mod_quiz-util-slot":{"requires":["node","moodle-mod_quiz-util-base"]},"moodle-mod_quiz-util-page":{"requires":["node","moodle-mod_quiz-util-base"]}}},"moodle-mod_quiz-modform":{"requires":["base","node","event"]},"moodle-mod_quiz-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-base","moodle-mod_quiz-util-page","moodle-mod_quiz-util-slot","moodle-course-util"]},"moodle-mod_quiz-quizbase":{"requires":["base","node"]},"moodle-mod_quiz-quizquestionbank":{"requires":["base","event","node","io","io-form","yui-later","moodle-question-qbankmanager","moodle-core-notification-dialogue"]},"moodle-mod_quiz-toolboxes":{"requires":["base","node","event","event-key","io","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-slot","moodle-core-notification-ajaxexception"]},"moodle-mod_quiz-repaginate":{"requires":["base","event","node","io","moodle-core-notification-dialogue"]},"moodle-mod_quiz-questionchooser":{"requires":["moodle-core-chooserdialogue","moodle-mod_quiz-util","querystring-parse"]},"moodle-mod_quiz-autosave":{"requires":["base","node","event","event-valuechange","node-event-delegate","io-form"]},"moodle-mod_quiz-randomquestion":{"requires":["base","event","node","io","moodle-core-notification-dialogue"]},"moodle-message_airnotifier-toolboxes":{"requires":["base","node","io"]},"moodle-filter_glossary-autolinker":{"requires":["base","node","io-base","json-parse","event-delegate","overlay","moodle-core-event","moodle-core-notification-alert","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-filter_mathjaxloader-loader":{"requires":["moodle-core-event"]},"moodle-editor_atto-rangy":{"requires":[]},"moodle-editor_atto-editor":{"requires":["node","transition","io","overlay","escape","event","event-simulate","event-custom","node-event-html5","node-event-simulate","yui-throttle","moodle-core-notification-dialogue","moodle-core-notification-confirm","moodle-editor_atto-rangy","handlebars","timers","querystring-stringify"]},"moodle-editor_atto-plugin":{"requires":["node","base","escape","event","event-outside","handlebars","event-custom","timers","moodle-editor_atto-menu"]},"moodle-editor_atto-menu":{"requires":["moodle-core-notification-dialogue","node","event","event-custom"]},"moodle-report_eventlist-eventfilter":{"requires":["base","event","node","node-event-delegate","datatable","autocomplete","autocomplete-filters"]},"moodle-report_loglive-fetchlogs":{"requires":["base","event","node","io","node-event-delegate"]},"moodle-report_overviewstats-charts":{"requires":["base","node","charts","charts-legend"]},"moodle-gradereport_grader-gradereporttable":{"requires":["base","node","event","handlebars","overlay","event-hover"]},"moodle-gradereport_history-userselector":{"requires":["escape","event-delegate","event-key","handlebars","io-base","json-parse","moodle-core-notification-dialogue"]},"moodle-tool_capability-search":{"requires":["base","node"]},"moodle-tool_lp-dragdrop-reorder":{"requires":["moodle-core-dragdrop"]},"moodle-tool_monitor-dropdown":{"requires":["base","event","node"]},"moodle-assignfeedback_editpdf-editor":{"requires":["base","event","node","io","graphics","json","event-move","event-resize","transition","querystring-stringify-simple","moodle-core-notification-dialog","moodle-core-notification-alert","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-atto_accessibilitychecker-button":{"requires":["color-base","moodle-editor_atto-plugin"]},"moodle-atto_accessibilityhelper-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_align-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_bold-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_charmap-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_clear-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_collapse-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_emoticon-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_equation-button":{"requires":["moodle-editor_atto-plugin","moodle-core-event","io","event-valuechange","tabview","array-extras"]},"moodle-atto_html-button":{"requires":["moodle-editor_atto-plugin","event-valuechange"]},"moodle-atto_image-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_indent-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_italic-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_link-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_managefiles-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_managefiles-usedfiles":{"requires":["node","escape"]},"moodle-atto_media-button":{"requires":["moodle-editor_atto-plugin","moodle-form-shortforms"]},"moodle-atto_noautolink-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_orderedlist-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_rtl-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_strike-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_subscript-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_superscript-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_table-button":{"requires":["moodle-editor_atto-plugin","moodle-editor_atto-menu","event","event-valuechange"]},"moodle-atto_title-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_underline-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_undo-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_unorderedlist-button":{"requires":["moodle-editor_atto-plugin"]}}},"gallery":{"name":"gallery","base":"https:\/\/elearning.rcub.bg.ac.rs\/moodle\/lib\/yuilib\/gallery\/","combine":true,"comboBase":"https:\/\/elearning.rcub.bg.ac.rs\/moodle\/theme\/yui_combo.php?","ext":false,"root":"gallery\/1680707760\/","patterns":{"gallery-":{"group":"gallery"}}}},"modules":{"core_filepicker":{"name":"core_filepicker","fullpath":"https:\/\/elearning.rcub.bg.ac.rs\/moodle\/lib\/javascript.php\/1680707760\/repository\/filepicker.js","requires":["base","node","node-event-simulate","json","async-queue","io-base","io-upload-iframe","io-form","yui2-treeview","panel","cookie","datatable","datatable-sort","resize-plugin","dd-plugin","escape","moodle-core_filepicker","moodle-core-notification-dialogue"]},"core_comment":{"name":"core_comment","fullpath":"https:\/\/elearning.rcub.bg.ac.rs\/moodle\/lib\/javascript.php\/1680707760\/comment\/comment.js","requires":["base","io-base","node","json","yui2-animation","overlay","escape"]},"mathjax":{"name":"mathjax","fullpath":"https:\/\/cdnjs.cloudflare.com\/ajax\/libs\/mathjax\/2.7.1\/MathJax.js?delayStartupUntil=configured"}}};
+M.yui.loader = {modules: {}};
+
+//]]>
+</script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body  id="page-course-index-category" class="format-site  path-course path-course-index gecko dir-ltr lang-sr_lt yui-skin-sam yui3-skin-sam elearning-rcub-bg-ac-rs--moodle pagelayout-coursecategory course-1 context-177768 category-156 category-155 drawer-open-left">
+
+<div id="page-wrapper">
+
+    <div>
+    <a class="sr-only sr-only-focusable" href="#maincontent">Idi na glavni sadržaj</a>
+</div><script type="text/javascript" src="https://elearning.rcub.bg.ac.rs/moodle/theme/yui_combo.php?rollup/3.17.2/yui-moodlesimple-min.js"></script><script type="text/javascript" src="https://elearning.rcub.bg.ac.rs/moodle/lib/javascript.php/1680707760/lib/javascript-static.js"></script>
+<script type="text/javascript">
+//<![CDATA[
+document.body.className += ' jsenabled';
+//]]>
+</script>
+
+
+
+    <header role="banner" class="pos-f-t navbar navbar-full navbar-light bg-faded navbar-static-top moodle-has-zindex">
+    
+        <div class="container-fluid navbar-nav">
+    
+            <div data-region="drawer-toggle">
+                <button aria-expanded="true" aria-controls="nav-drawer" type="button" class="btn pull-xs-left m-r-1 btn-secondary" data-action="toggle-drawer" data-side="left" data-preference="drawer-open-nav"><i class="icon fa fa-bars fa-fw " aria-hidden="true"  aria-label=""></i><span class="sr-only">Bočni panel</span></button>
+            </div>
+    
+            <a href="https://elearning.rcub.bg.ac.rs/moodle" class="navbar-brand 
+                    hidden-sm-down
+                    ">
+                <span class="site-name hidden-sm-down">RCUBeLearning</span>
+            </a>
+    
+            <!-- user_menu -->
+            <div class="usermenu"><div class="action-menu moodle-actionmenu nowrap-items" id="action-menu-1" data-enhance="moodle-core-actionmenu">
+
+        <div class="menubar" id="action-menu-1-menubar" role="menubar">
+
+            <div class="dropdown d-inline">
+    <a href="#" class=" dropdown-toggle" id="dropdown-1" title="" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span class="userbutton"><span class="usertext">Dunja Lalić</span><span class="avatars"><span class="avatar current"><img src="https://elearning.rcub.bg.ac.rs/moodle/theme/image.php/boost/core/1680707760/u/f2" alt="Slika Dunja Lalić" title="Slika Dunja Lalić" class="userpicture defaultuserpic" width="35" height="35" role="presentation" /></span></span></span><b class="caret"></b></a>
+        <div class="dropdown-menu dropdown-menu-right menu  align-tr-br" id="action-menu-1-menu" data-rel="menu-content" aria-labelledby="action-menu-toggle-1" role="menu" data-align="tr-br">
+            <a href="https://elearning.rcub.bg.ac.rs/moodle/my/" class="dropdown-item menu-action" role="menuitem" data-title="mymoodle,admin" aria-labelledby="actionmenuaction-1"><i class="icon fa fa-tachometer fa-fw " aria-hidden="true" title="Kontrolni panel" aria-label="Kontrolni panel"></i><span class="menu-action-text" id="actionmenuaction-1">Kontrolni panel</span></a><div class="dropdown-divider"></div><a href="https://elearning.rcub.bg.ac.rs/moodle/user/profile.php?id=109497" class="dropdown-item menu-action" role="menuitem" data-title="profile,moodle" aria-labelledby="actionmenuaction-2"><i class="icon fa fa-user fa-fw " aria-hidden="true" title="Profil" aria-label="Profil"></i><span class="menu-action-text" id="actionmenuaction-2">Profil</span></a><a href="https://elearning.rcub.bg.ac.rs/moodle/grade/report/overview/index.php" class="dropdown-item menu-action" role="menuitem" data-title="grades,grades" aria-labelledby="actionmenuaction-3"><i class="icon fa fa-table fa-fw " aria-hidden="true" title="Ocene" aria-label="Ocene"></i><span class="menu-action-text" id="actionmenuaction-3">Ocene</span></a><a href="https://elearning.rcub.bg.ac.rs/moodle/message/index.php" class="dropdown-item menu-action" role="menuitem" data-title="messages,message" aria-labelledby="actionmenuaction-4"><i class="icon fa fa-comment fa-fw " aria-hidden="true" title="Poruke" aria-label="Poruke"></i><span class="menu-action-text" id="actionmenuaction-4">Poruke</span></a><a href="https://elearning.rcub.bg.ac.rs/moodle/user/preferences.php" class="dropdown-item menu-action" role="menuitem" data-title="preferences,moodle" aria-labelledby="actionmenuaction-5"><i class="icon fa fa-wrench fa-fw " aria-hidden="true" title="Parametri" aria-label="Parametri"></i><span class="menu-action-text" id="actionmenuaction-5">Parametri</span></a><div class="dropdown-divider"></div><a href="https://elearning.rcub.bg.ac.rs/moodle/login/logout.php?sesskey=R7jXSHqYcE" class="dropdown-item menu-action" role="menuitem" data-title="logout,moodle" aria-labelledby="actionmenuaction-6"><i class="icon fa fa-sign-out fa-fw " aria-hidden="true" title="Odjava" aria-label="Odjava"></i><span class="menu-action-text" id="actionmenuaction-6">Odjava</span></a>
+        </div>
+</div>
+
+
+        </div>
+
+</div></div>
+    
+            <!-- navbar_plugin_output -->
+            <div class="popover-region collapsed popover-region-notifications"
+    id="nav-notification-popover-container" data-userid="109497"
+    data-region="popover-region">
+    <div class="popover-region-toggle nav-link"
+        data-region="popover-region-toggle"
+        aria-role="button"
+        aria-controls="popover-region-container-69b7b0e67c16069b7b0e6729fe13"
+        aria-haspopup="true"
+        aria-label="Prikaži prozor za obaveštenja bez novih obaveštenja"
+        tabindex="0">
+                <i class="icon fa fa-bell fa-fw " aria-hidden="true" title="Prekidač menija sa obaveštenjima" aria-label="Prekidač menija sa obaveštenjima"></i>
+        <div class="count-container hidden" data-region="count-container"></div>
+
+    </div>
+    <div 
+        id="popover-region-container-69b7b0e67c16069b7b0e6729fe13"
+        class="popover-region-container"
+        data-region="popover-region-container"
+        aria-expanded="false"
+        aria-hidden="true"
+        aria-label="Prozor za obaveštenja"
+        role="region">
+        <div class="popover-region-header-container">
+            <h3 class="popover-region-header-text" data-region="popover-region-header-text">Obaveštenja</h3>
+            <div class="popover-region-header-actions" data-region="popover-region-header-actions">        <a class="mark-all-read-button"
+           href="#"
+           title="Označi sve kao pročitano"
+           data-action="mark-all-read"
+           role="button">
+            <span class="normal-icon"><i class="icon fa fa-check fa-fw " aria-hidden="true" title="Označi sve kao pročitano" aria-label="Označi sve kao pročitano"></i></span>
+            <span class="loading-icon"><img class="icon " alt="Učitavanje" title="Učitavanje" src="https://elearning.rcub.bg.ac.rs/moodle/theme/image.php/boost/core/1680707760/y/loading" /></span>
+        </a>
+        <a href="https://elearning.rcub.bg.ac.rs/moodle/message/notificationpreferences.php?userid=109497"
+           title="Parametri obaveštenja">
+            <i class="icon fa fa-cog fa-fw " aria-hidden="true" title="Parametri obaveštenja" aria-label="Parametri obaveštenja"></i>
+        </a>
+</div>
+        </div>
+        <div class="popover-region-content-container" data-region="popover-region-content-container">
+            <div class="popover-region-content" data-region="popover-region-content">
+                        <div class="all-notifications"
+            data-region="all-notifications"
+            role="log"
+            aria-busy="false"
+            aria-atomic="false"
+            aria-relevant="additions"></div>
+        <div class="empty-message" tabindex="0" data-region="empty-message">Nemate obaveštenja</div>
+
+            </div>
+            <span class="loading-icon"><img class="icon " alt="Učitavanje" title="Učitavanje" src="https://elearning.rcub.bg.ac.rs/moodle/theme/image.php/boost/core/1680707760/y/loading" /></span>
+        </div>
+                <a class="see-all-link"
+                    href="https://elearning.rcub.bg.ac.rs/moodle/message/output/popup/notifications.php">
+                    <div class="popover-region-footer-container">
+                        <div class="popover-region-seeall-text">Pogledaj sve</div>
+                    </div>
+                </a>
+    </div>
+</div>
+    
+            <!-- search_box -->
+            <span class="hidden-md-down">
+            
+            </span>
+    
+            <nav class="nav navbar-nav hidden-md-down">
+                <!-- custom_menu -->
+                <div class="dropdown nav-item">
+    <a class="dropdown-toggle nav-link" id="drop-down-69b7b0e67cba969b7b0e6729fe16" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" href="#">
+        Srpski ‎(sr_lt)‎
+    </a>
+    <div class="dropdown-menu" aria-labelledby="drop-down-69b7b0e67cba969b7b0e6729fe16">
+                <a class="dropdown-item" href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=de" title="Deutsch ‎(de)‎">Deutsch ‎(de)‎</a>
+                <a class="dropdown-item" href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=en" title="English ‎(en)‎">English ‎(en)‎</a>
+                <a class="dropdown-item" href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=es_es" title="Español - España ‎(es_es)‎">Español - España ‎(es_es)‎</a>
+                <a class="dropdown-item" href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=es" title="Español - Internacional ‎(es)‎">Español - Internacional ‎(es)‎</a>
+                <a class="dropdown-item" href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=it" title="Italiano ‎(it)‎">Italiano ‎(it)‎</a>
+                <a class="dropdown-item" href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=nl" title="Nederlands ‎(nl)‎">Nederlands ‎(nl)‎</a>
+                <a class="dropdown-item" href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=pt" title="Português - Portugal ‎(pt)‎">Português - Portugal ‎(pt)‎</a>
+                <a class="dropdown-item" href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=sr_lt" title="Srpski ‎(sr_lt)‎">Srpski ‎(sr_lt)‎</a>
+                <a class="dropdown-item" href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=sr_cr" title="Српски ‎(sr_cr)‎">Српски ‎(sr_cr)‎</a>
+    </div>
+</div>
+                <!-- page_heading_menu -->
+                
+            </nav>
+        </div>
+    </header>
+    
+
+    <div id="page" class="container-fluid">
+        <header id="page-header" class="row"><div class="col-xs-12 p-a-1"><div class="card"><div class="card-block"><div class="pull-xs-right context-header-settings-menu"></div><div class="pull-xs-left"><div class="page-context-header"><div class="page-header-headings"><h1>Računarski centar Univerziteta u Beogradu - eLearning portal</h1></div></div></div><div class="clearfix w-100 pull-xs-left" id="page-navbar"><div class="breadcrumb-nav"><nav role="navigation">
+    <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="https://elearning.rcub.bg.ac.rs/moodle/" >Početna stranica</a></li>
+                <li class="breadcrumb-item"><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php" >Kursevi</a></li>
+                <li class="breadcrumb-item"><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=155" >Akademija tehničko-umetničkih strukovnih studija Beograd</a></li>
+                <li class="breadcrumb-item"><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156" >Visoka ICT škola</a></li>
+    </ol>
+</nav></div><div class="breadcrumb-button pull-xs-right"></div></div><div id="course-header"></div></div></div></div></header>
+
+        <div id="page-content" class="row">
+            <div id="region-main-box" class="col-xs-12">
+                <div id="region-main-settings-menu" class="hidden-print ">
+                    <div> <div class="action-menu moodle-actionmenu" id="action-menu-3" data-enhance="moodle-core-actionmenu">
+
+        <div class="menubar" id="action-menu-3-menubar" role="menubar">
+
+            <div class="dropdown d-inline">
+    <a href="#" class=" dropdown-toggle" id="dropdown-3" title="Akcije" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="icon fa fa-cog fa-fw " aria-hidden="true"  aria-label=""></i></a>
+        <div class="dropdown-menu dropdown-menu-right menu align-tr-br" id="action-menu-3-menu" data-rel="menu-content" aria-labelledby="action-menu-toggle-3" role="menu" data-align="tr-br">
+            <div class="dropdown-item">
+
+    <a href="https://elearning.rcub.bg.ac.rs/moodle/admin/tool/lp/competencyframeworks.php?pagecontextid=177768" id="action_link69b7b0e6729fe17" class=""  role="menuitem" ><i class="icon fa fa-check-square-o fa-fw " aria-hidden="true"  aria-label=""></i>Okviri kompetencija</a>
+
+
+
+</div>
+        </div>
+</div>
+
+
+        </div>
+
+</div> </div>
+                </div>
+                <section id="region-main" >
+                    <div class="card card-block">
+                        <div class="region_main_settings_menu_proxy"></div>
+                    <span class="notifications" id="user-notifications"></span>
+                    <div role="main"><span id="maincontent"></span><span></span><div class="categorypicker"><div class="singleselect d-inline-block">
+    <form method="get" action="https://elearning.rcub.bg.ac.rs/moodle/course/index.php" class="form-inline" id="switchcategory">
+            <label for="single_select69b7b0e6729fe1">
+                Kategorije kurseva:
+            </label>
+        <select  id="single_select69b7b0e6729fe1" class="custom-select singleselect" name="categoryid">
+                    <option  value="59" >Univerziteti</option>
+                    <option  value="60" >Univerziteti / Univerzitet u Beogradu</option>
+                    <option  value="116" >Univerziteti / Univerzitet u Beogradu / Studije pri Univerzitetu u Beogradu</option>
+                    <option  value="123" >Univerziteti / Univerzitet u Beogradu / Studije pri Univerzitetu u Beogradu / Terorizam, organizovani kriminal i bezbednost</option>
+                    <option  value="174" >Univerziteti / Univerzitet u Beogradu / Studije pri Univerzitetu u Beogradu / Klimatske promene i adaptacija na klimatske promene</option>
+                    <option  value="175" >Univerziteti / Univerzitet u Beogradu / Studije pri Univerzitetu u Beogradu / Klimatske promene i adaptacija na klimatske promene / 2025/2026</option>
+                    <option  value="56" >Univerziteti / Univerzitet u Beogradu / Ekonomski fakultet</option>
+                    <option  value="5" >Univerziteti / Univerzitet u Beogradu / Elektrotehnički fakultet</option>
+                    <option  value="12" >Univerziteti / Univerzitet u Beogradu / Fakultet organizacionih nauka</option>
+                    <option  value="34" >Univerziteti / Univerzitet u Beogradu / Fakultet političkih nauka</option>
+                    <option  value="22" >Univerziteti / Univerzitet u Beogradu / Fakultet sporta i fizičkog vaspitanja</option>
+                    <option  value="162" >Univerziteti / Univerzitet u Beogradu / Fakultet sporta i fizičkog vaspitanja / Erasmus+ Sport - RePLAY E-learning</option>
+                    <option  value="100" >Univerziteti / Univerzitet u Beogradu / Fakultet za fizičku hemiju</option>
+                    <option  value="3" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet</option>
+                    <option  value="97" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2014-2015</option>
+                    <option  value="101" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2016-2017</option>
+                    <option  value="58" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2013-2014</option>
+                    <option  value="43" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2012-2013</option>
+                    <option  value="107" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2017-2018</option>
+                    <option  value="99" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2015-2016</option>
+                    <option  value="38" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2011-2012</option>
+                    <option  value="20" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2007-2008</option>
+                    <option  value="16" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2009-2010</option>
+                    <option  value="96" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / DAAD funded projects</option>
+                    <option  value="42" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / DAAD funded projects / 2012 GEFFA  Project (DAAD)</option>
+                    <option  value="30" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2010-2011</option>
+                    <option  value="17" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2008-2009</option>
+                    <option  value="109" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2018-2019</option>
+                    <option  value="115" >Univerziteti / Univerzitet u Beogradu / Arhitektonski fakultet / 2019-2020</option>
+                    <option  value="18" >Univerziteti / Univerzitet u Beogradu / Filološki fakultet</option>
+                    <option  value="19" >Univerziteti / Univerzitet u Beogradu / Filološki fakultet / Nemački jezik i književnost</option>
+                    <option  value="31" >Univerziteti / Univerzitet u Beogradu / Filološki fakultet / Engleski jezik i književnost</option>
+                    <option  value="15" >Univerziteti / Univerzitet u Beogradu / Filozofski fakultet</option>
+                    <option  value="36" >Univerziteti / Univerzitet u Beogradu / Građevinski fakultet</option>
+                    <option  value="57" >Univerziteti / Univerzitet u Beogradu / Građevinski fakultet / 2013/14</option>
+                    <option  value="45" >Univerziteti / Univerzitet u Beogradu / Građevinski fakultet / 2012/13</option>
+                    <option  value="37" >Univerziteti / Univerzitet u Beogradu / Građevinski fakultet / 2010/11</option>
+                    <option  value="39" >Univerziteti / Univerzitet u Beogradu / Građevinski fakultet / 2011/12</option>
+                    <option  value="110" >Univerziteti / Univerzitet u Beogradu / Matematički fakultet</option>
+                    <option  value="111" >Univerziteti / Univerzitet u Beogradu / Matematički fakultet / 2018/19</option>
+                    <option  value="113" >Univerziteti / Univerzitet u Beogradu / Matematički fakultet / 2019/20</option>
+                    <option  value="128" >Univerziteti / Univerzitet u Beogradu / Matematički fakultet / 2020/21</option>
+                    <option  value="153" >Univerziteti / Univerzitet u Beogradu / Matematički fakultet / 2021/22</option>
+                    <option  value="167" >Univerziteti / Univerzitet u Beogradu / Matematički fakultet / 2022/23</option>
+                    <option  value="168" >Univerziteti / Univerzitet u Beogradu / Matematički fakultet / 2023/2024</option>
+                    <option  value="170" >Univerziteti / Univerzitet u Beogradu / Matematički fakultet / 2024/2025</option>
+                    <option  value="173" >Univerziteti / Univerzitet u Beogradu / Matematički fakultet / 2025/2026</option>
+                    <option  value="21" >Univerziteti / Univerzitet u Beogradu / Mašinski fakultet</option>
+                    <option  value="129" >Univerziteti / Univerzitet u Beogradu / Mašinski fakultet / Laboratorija za toplotne turbomašine</option>
+                    <option  value="7" >Univerziteti / Univerzitet u Beogradu / Medicinski fakultet</option>
+                    <option  value="49" >Univerziteti / Univerzitet u Beogradu / Stomatološki fakultet</option>
+                    <option  value="23" >Univerziteti / Univerzitet u Beogradu / Obuke na Univerzitetu u Beogradu</option>
+                    <option  value="25" >Univerziteti / Univerzitet u Beogradu / Obuke na Univerzitetu u Beogradu / Obuka 02</option>
+                    <option  value="27" >Univerziteti / Univerzitet u Beogradu / Obuke na Univerzitetu u Beogradu / Obuka 03</option>
+                    <option  value="24" >Univerziteti / Univerzitet u Beogradu / Obuke na Univerzitetu u Beogradu / Obuka 01</option>
+                    <option  value="28" >Univerziteti / Univerzitet u Beogradu / Obuke na Univerzitetu u Beogradu / Obuka 04</option>
+                    <option  value="29" >Univerziteti / Univerzitet u Beogradu / Obuke na Univerzitetu u Beogradu / Obuka 05</option>
+                    <option  value="35" >Univerziteti / Univerzitet u Beogradu / Obuke na Univerzitetu u Beogradu / Obuka 07</option>
+                    <option  value="40" >Univerziteti / Univerzitet u Beogradu / Obuke na Univerzitetu u Beogradu / Obuka-08</option>
+                    <option  value="33" >Univerziteti / Univerzitet u Beogradu / Obuke na Univerzitetu u Beogradu / Obuka 06</option>
+                    <option  value="46" >Univerziteti / Univerzitet u Beogradu / Računarski centar Univerziteta u Beogradu</option>
+                    <option  value="166" >Univerziteti / Univerzitet u Beogradu / Računarski centar Univerziteta u Beogradu / ICT 2022/2023</option>
+                    <option  value="32" >Univerziteti / Univerzitet u Beogradu / Rudarsko-geološki fakultet</option>
+                    <option  value="14" >Univerziteti / Univerzitet u Beogradu / Šumarski fakultet</option>
+                    <option  value="105" >Univerziteti / Univerzitet u Beogradu / Centar za razvoj karijere</option>
+                    <option  value="98" >Univerziteti / Univerzitet u Beogradu / Tehnički fakultet Bor</option>
+                    <option  value="103" >Univerziteti / Univerzitet u Beogradu / Učiteljski fakultet</option>
+                    <option  value="104" >Univerziteti / Univerzitet u Beogradu / Fizički fakultet</option>
+                    <option  value="6" >Univerziteti / Univerzitet u Beogradu / Saobraćajni fakultet</option>
+                    <option  value="108" >Univerziteti / Univerzitet u Beogradu / Institut za biološka istraživanja „Siniša Stanković"</option>
+                    <option  value="114" >Univerziteti / Univerzitet u Beogradu / Tehnološko-metalurški fakultet</option>
+                    <option  value="117" >Univerziteti / Univerzitet u Beogradu / Fakultet za specijalnu edukaciju i rehabilitaciju</option>
+                    <option  value="118" >Univerziteti / Univerzitet u Beogradu / Pravoslavni bogoslovski fakultet</option>
+                    <option  value="119" >Univerziteti / Univerzitet u Beogradu / Geografski fakultet</option>
+                    <option  value="121" >Univerziteti / Univerzitet u Beogradu / Fakultet bezbednosti</option>
+                    <option  value="122" >Univerziteti / Univerzitet u Beogradu / Pravni fakultet</option>
+                    <option  value="169" >Univerziteti / Univerzitet u Beogradu / Alumni UB</option>
+                    <option  value="130" >Univerziteti / Univerzitet u Beogradu / Zavod za fiziku tehničkih fakulteta Univerziteta u Beogradu</option>
+                    <option  value="176" >Univerziteti / Univerzitet u Beogradu / Institut za filozofiju i društvenu teoriju Univerziteta u Beogradu</option>
+                    <option  value="62" >Univerziteti / Univerzitet u Novom sadu</option>
+                    <option  value="13" >Univerziteti / Univerzitet u Novom sadu / Ekonomski fakultet, Subotica</option>
+                    <option  value="47" >Univerziteti / Univerzitet u Novom sadu / Filozofski fakultet</option>
+                    <option  value="48" >Univerziteti / Univerzitet u Novom sadu / Filozofski fakultet / Odsek za Anglistiku</option>
+                    <option  value="11" >Univerziteti / Univerzitet u Novom sadu / Medicinski fakultet</option>
+                    <option  value="9" >Univerziteti / Univerzitet u Novom sadu / Prirodno matematički fakultet</option>
+                    <option  value="63" >Univerziteti / Univerzitet u Kragujevcu</option>
+                    <option  value="8" >Univerziteti / Univerzitet u Kragujevcu / Mašinski fakultet</option>
+                    <option  value="10" >Univerziteti / Univerzitet u Kragujevcu / Tehnički fakultet, Čačak</option>
+                    <option  value="102" >Univerziteti / Univerzitet u Kragujevcu / Filološko-umetnički fakultet</option>
+                    <option  value="61" >Univerziteti / Univerzitet umetnosti u Beogradu</option>
+                    <option  value="112" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet muzičke umetnosti</option>
+                    <option  value="124" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti</option>
+                    <option  value="125" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti / Arhitektonski sklopovi</option>
+                    <option  value="142" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti / Dizajn enterijera i nameštaja</option>
+                    <option  value="143" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti / Dizajn enterijera i nameštaja / OAS-1. godina</option>
+                    <option  value="148" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti / Dizajn enterijera i nameštaja / OAS-1. godina / Školska 2020/2021. godina</option>
+                    <option  value="144" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti / Dizajn enterijera i nameštaja / OAS-2. godina</option>
+                    <option  value="149" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti / Dizajn enterijera i nameštaja / OAS-2. godina / Školska 2020/2021. godina</option>
+                    <option  value="145" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti / Dizajn enterijera i nameštaja / OAS-3. godina</option>
+                    <option  value="150" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti / Dizajn enterijera i nameštaja / OAS-3. godina / Školska 2020/2021. godina</option>
+                    <option  value="146" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti / Dizajn enterijera i nameštaja / OAS-4. godina</option>
+                    <option  value="151" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti / Dizajn enterijera i nameštaja / OAS-4. godina / Školska 2020/2021. godina</option>
+                    <option  value="147" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti / Dizajn enterijera i nameštaja / MAS</option>
+                    <option  value="152" >Univerziteti / Univerzitet umetnosti u Beogradu / Fakultet primenjenih umetnosti / Dizajn enterijera i nameštaja / MAS / Školska 2020/2021. godina</option>
+                    <option  value="66" >Univerziteti / Univerzitet u Prištini, Kosovska Mitrovica</option>
+                    <option  value="54" >Univerziteti / Univerzitet u Prištini, Kosovska Mitrovica / Fakultet tehničkih nauka</option>
+                    <option  value="55" >Univerziteti / Univerzitet u Prištini, Kosovska Mitrovica / Fakultet tehničkih nauka / Inženjerstvo zaštite životne sredine</option>
+                    <option  value="53" >Univerziteti / Univerzitet u Prištini, Kosovska Mitrovica / Ekonomski fakultet</option>
+                    <option  value="51" >Univerziteti / Univerzitet u Prištini, Kosovska Mitrovica / Fakultet za fizičku kulturu, Leposavić</option>
+                    <option  value="50" >Univerziteti / Univerzitet u Prištini, Kosovska Mitrovica / Filozofski fakultet</option>
+                    <option  value="52" >Univerziteti / Univerzitet u Prištini, Kosovska Mitrovica / Poljoprivredni fakultet</option>
+                    <option  value="26" >Univerziteti / Univerzitet u Prištini, Kosovska Mitrovica / Medicinski fakultet</option>
+                    <option  value="64" >Univerziteti / Univerzitet u Nišu</option>
+                    <option  value="65" >Univerziteti / Univerzitet u Novom Pazaru</option>
+                    <option  value="1" >Razno</option>
+                    <option  value="126" >Razno / Master 4.0</option>
+                    <option  value="41" >Razno / Astronomska observatorija, Beograd</option>
+                    <option  value="44" >Razno / Akademija strukovnih studija Šumadija</option>
+                    <option  value="2" >Razno / Probni kursevi</option>
+                    <option  value="120" >Razno / Beogradska akademija poslovnih i umetničkih strukovnih studija</option>
+                    <option  value="127" >Razno / Akademija za poslovnu ekonomiju, Čačak</option>
+                    <option  value="171" >Razno / Circ-Boost projekat</option>
+                    <option  value="155" >Akademija tehničko-umetničkih strukovnih studija Beograd</option>
+                    <option  value="156" selected>Akademija tehničko-umetničkih strukovnih studija Beograd / Visoka ICT škola</option>
+                    <option  value="157" >Akademija tehničko-umetničkih strukovnih studija Beograd / Visoka ICT škola / Osnovne studije</option>
+                    <option  value="161" >Akademija tehničko-umetničkih strukovnih studija Beograd / Visoka ICT škola / Osnovne studije / 2025/2026</option>
+                    <option  value="158" >Akademija tehničko-umetničkih strukovnih studija Beograd / Visoka ICT škola / Master studije</option>
+                    <option  value="159" >Akademija tehničko-umetničkih strukovnih studija Beograd / Visoka ICT škola / Master studije / I godina</option>
+                    <option  value="160" >Akademija tehničko-umetničkih strukovnih studija Beograd / Visoka ICT škola / Master studije / II godina</option>
+                    <option  value="163" >Akademija tehničko-umetničkih strukovnih studija Beograd / Visoka ICT škola / Projekti</option>
+                    <option  value="172" >Akademija tehničko-umetničkih strukovnih studija Beograd / Visoka ICT škola / Pripremna nastava</option>
+        </select>
+        <noscript>
+            <input type="submit" role="button" class="btn btn-secondary" value="Dalje">
+        </noscript>
+    </form>
+</div></div><form action="https://elearning.rcub.bg.ac.rs/moodle/course/search.php" id="coursesearch" method="get" class="form-inline">
+    <fieldset class="coursesearchbox invisiblefieldset">
+        <label for="coursesearchbox">Pretraži kurseve</label>
+        <input id="coursesearchbox" name="search" type="text" size="30" value="" class="form-control">
+        <button class="btn btn-secondary" type="submit">Dalje</button>
+    </fieldset>
+</form><div class="course_category_tree clearfix category-browse category-browse-156"><div class="collapsible-actions"><a class="collapseexpand" href="#">Proširi sve</a></div><div class="content"><div class="subcategories"><div class="category notloaded with_children collapsed" data-categoryid="157" data-depth="1" data-showcourses="15" data-type="0"><div class="info"><h3 class="categoryname"><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=157">Osnovne studije</a></h3></div><div class="content"></div></div><div class="category notloaded with_children collapsed" data-categoryid="158" data-depth="1" data-showcourses="15" data-type="0"><div class="info"><h3 class="categoryname"><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=158">Master studije</a></h3></div><div class="content"></div></div><div class="category notloaded with_children collapsed" data-categoryid="163" data-depth="1" data-showcourses="15" data-type="0"><div class="info"><h3 class="categoryname"><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=163">Projekti</a></h3></div><div class="content"></div></div><div class="category notloaded with_children collapsed" data-categoryid="172" data-depth="1" data-showcourses="15" data-type="0"><div class="info"><h3 class="categoryname"><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=172">Pripremna nastava</a></h3></div><div class="content"></div></div></div></div></div><div class="buttons"><div class="singlebutton">
+    <form method="get" action="https://elearning.rcub.bg.ac.rs/moodle/course/request.php" >
+        <button type="submit" class="btn btn-secondary"
+            id="single_button69b7b0e6729fe2"
+            title=""
+            >Zahtevaj kurs</button>
+    </form>
+</div></div></div>
+                    
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+    <div id="nav-drawer" data-region="drawer" class="hidden-print moodle-has-zindex " aria-hidden="false" tabindex="-1">
+        <nav class="list-group">
+            <a class="list-group-item list-group-item-action " href="https://elearning.rcub.bg.ac.rs/moodle/" data-key="home">
+                <div class="m-l-0">
+                        Početna stranica
+                </div>
+            </a>
+            <a class="list-group-item list-group-item-action " href="https://elearning.rcub.bg.ac.rs/moodle/my/" data-key="home">
+                <div class="m-l-0">
+                        Kontrolni panel
+                </div>
+            </a>
+            <a class="list-group-item list-group-item-action " href="https://elearning.rcub.bg.ac.rs/moodle/calendar/view.php?view=month" data-key="calendar">
+                <div class="m-l-0">
+                        Kalendar
+                </div>
+            </a>
+            <div class="list-group-item" data-key="mycourses">
+                <div class="m-l-0">
+                    Moji kursevi
+                </div>
+            </div>
+            <a class="list-group-item list-group-item-action " href="https://elearning.rcub.bg.ac.rs/moodle/course/view.php?id=1167" data-key="1167">
+                <div class="m-l-1">
+                        AS Windows - 2025/2026
+                </div>
+            </a>
+            <a class="list-group-item list-group-item-action " href="https://elearning.rcub.bg.ac.rs/moodle/course/view.php?id=1187" data-key="1187">
+                <div class="m-l-1">
+                        EJ-IT - 2023/2024
+                </div>
+            </a>
+            <a class="list-group-item list-group-item-action " href="https://elearning.rcub.bg.ac.rs/moodle/course/view.php?id=1189" data-key="1189">
+                <div class="m-l-1">
+                        EJ struke_IT
+                </div>
+            </a>
+            <a class="list-group-item list-group-item-action " href="https://elearning.rcub.bg.ac.rs/moodle/course/view.php?id=1205" data-key="1205">
+                <div class="m-l-1">
+                        MU1 - 2024/2025
+                </div>
+            </a>
+            <a class="list-group-item list-group-item-action " href="https://elearning.rcub.bg.ac.rs/moodle/course/view.php?id=1210" data-key="1210">
+                <div class="m-l-1">
+                        C# 1 - 2025/2026
+                </div>
+            </a>
+            <a class="list-group-item list-group-item-action " href="https://elearning.rcub.bg.ac.rs/moodle/course/view.php?id=1211" data-key="1211">
+                <div class="m-l-1">
+                        C#2 - 2025/2026
+                </div>
+            </a>
+            <a class="list-group-item list-group-item-action " href="https://elearning.rcub.bg.ac.rs/moodle/course/view.php?id=1242" data-key="1242">
+                <div class="m-l-1">
+                        RM1 - 2025/2026
+                </div>
+            </a>
+        </nav>
+    </div>
+</div>
+<footer id="page-footer" class="p-y-1 bg-inverse">
+    <div class="container">
+        <div id="course-footer"></div>
+
+
+        <div class="logininfo">Prijavljeni ste kao <a href="https://elearning.rcub.bg.ac.rs/moodle/user/profile.php?id=109497" title="Pregledaj profil">Dunja Lalić</a> (<a href="https://elearning.rcub.bg.ac.rs/moodle/login/logout.php?sesskey=R7jXSHqYcE">Odjava</a>)</div>
+        <div class="homelink"><a href="https://elearning.rcub.bg.ac.rs/moodle/">Početna stranica</a></div>
+        <nav class="nav navbar-nav hidden-lg-up">
+                <ul class="list-unstyled p-t-1">
+                                    <li><a href="#" title="Jezik">Srpski ‎(sr_lt)‎</a></li>
+                                <li>
+                                    <ul class="list-unstyled m-l-1">
+                                                        <li><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=de" title="Deutsch ‎(de)‎">Deutsch ‎(de)‎</a></li>
+                                                        <li><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=en" title="English ‎(en)‎">English ‎(en)‎</a></li>
+                                                        <li><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=es_es" title="Español - España ‎(es_es)‎">Español - España ‎(es_es)‎</a></li>
+                                                        <li><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=es" title="Español - Internacional ‎(es)‎">Español - Internacional ‎(es)‎</a></li>
+                                                        <li><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=it" title="Italiano ‎(it)‎">Italiano ‎(it)‎</a></li>
+                                                        <li><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=nl" title="Nederlands ‎(nl)‎">Nederlands ‎(nl)‎</a></li>
+                                                        <li><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=pt" title="Português - Portugal ‎(pt)‎">Português - Portugal ‎(pt)‎</a></li>
+                                                        <li><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=sr_lt" title="Srpski ‎(sr_lt)‎">Srpski ‎(sr_lt)‎</a></li>
+                                                        <li><a href="https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156&amp;lang=sr_cr" title="Српски ‎(sr_cr)‎">Српски ‎(sr_cr)‎</a></li>
+                                    </ul>
+                                </li>
+                </ul>
+        </nav>
+        
+        <script type="text/javascript">
+//<![CDATA[
+var require = {
+    baseUrl : 'https://elearning.rcub.bg.ac.rs/moodle/lib/requirejs.php/1680707760/',
+    // We only support AMD modules with an explicit define() statement.
+    enforceDefine: true,
+    skipDataMain: true,
+    waitSeconds : 0,
+
+    paths: {
+        jquery: 'https://elearning.rcub.bg.ac.rs/moodle/lib/javascript.php/1680707760/lib/jquery/jquery-3.1.0.min',
+        jqueryui: 'https://elearning.rcub.bg.ac.rs/moodle/lib/javascript.php/1680707760/lib/jquery/ui-1.12.1/jquery-ui.min',
+        jqueryprivate: 'https://elearning.rcub.bg.ac.rs/moodle/lib/javascript.php/1680707760/lib/requirejs/jquery-private'
+    },
+
+    // Custom jquery config map.
+    map: {
+      // '*' means all modules will get 'jqueryprivate'
+      // for their 'jquery' dependency.
+      '*': { jquery: 'jqueryprivate' },
+
+      // 'jquery-private' wants the real jQuery module
+      // though. If this line was not here, there would
+      // be an unresolvable cyclic dependency.
+      jqueryprivate: { jquery: 'jquery' }
+    }
+};
+
+//]]>
+</script>
+<script type="text/javascript" src="https://elearning.rcub.bg.ac.rs/moodle/lib/javascript.php/1680707760/lib/requirejs/require.min.js"></script>
+<script type="text/javascript">
+//<![CDATA[
+require(['core/first'], function() {
+;
+require(["media_videojs/loader"], function(loader) {
+    loader.setUp(function(videojs) {
+        videojs.options.flash.swf = "https://elearning.rcub.bg.ac.rs/moodle/media/player/videojs/videojs/video-js.swf";
+videojs.addLanguage("sr",{
+ "Play": "Pusti",
+ "Pause": "Pauza",
+ "Current Time": "Trenutno vrijeme",
+ "Duration Time": "Vrijeme trajanja",
+ "Remaining Time": "Preostalo vrijeme",
+ "Stream Type": "Način strimovanja",
+ "LIVE": "UŽIVO",
+ "Loaded": "Učitan",
+ "Progress": "Progres",
+ "Fullscreen": "Puni ekran",
+ "Non-Fullscreen": "Mali ekran",
+ "Mute": "Prigušen",
+ "Unmute": "Ne-prigušen",
+ "Playback Rate": "Stopa reprodukcije",
+ "Subtitles": "Podnaslov",
+ "subtitles off": "Podnaslov deaktiviran",
+ "Captions": "Titlovi",
+ "captions off": "Titlovi deaktivirani",
+ "Chapters": "Poglavlja",
+ "You aborted the media playback": "Isključili ste reprodukciju videa.",
+ "A network error caused the media download to fail part-way.": "Video se prestao preuzimati zbog greške na mreži.",
+ "The media could not be loaded, either because the server or network failed or because the format is not supported.": "Video se ne može reproducirati zbog servera, greške u mreži ili je format ne podržan.",
+ "The media playback was aborted due to a corruption problem or because the media used features your browser did not support.": "Reprodukcija videa je zaustavljenja zbog greške u formatu ili zbog verzije vašeg pretraživača.",
+ "No compatible source was found for this media.": "Nije nađen nijedan kompatibilan izvor ovog videa."
+});
+
+    });
+});;
+
+require(['jquery'], function($) {
+    $('#single_select69b7b0e6729fe1').change(function() {
+        var ignore = $(this).find(':selected').attr('data-ignore');
+        if (typeof ignore === typeof undefined) {
+            $('#switchcategory').submit();
+        }
+    });
+});
+;
+
+require(['jquery', 'message_popup/notification_popover_controller'], function($, controller) {
+    var container = $('#nav-notification-popover-container');
+    var controller = new controller(container);
+    controller.registerEventListeners();
+    controller.registerListNavigationEventListeners();
+});
+;
+
+require(['jquery'], function($) {
+    $('#single_select69b7b0e6729fe15').change(function() {
+        var ignore = $(this).find(':selected').attr('data-ignore');
+        if (typeof ignore === typeof undefined) {
+            $('#single_select_f69b7b0e6729fe14').submit();
+        }
+    });
+});
+;
+
+require(['jquery'], function($) {
+    $('#single_select69b7b0e6729fe19').change(function() {
+        var ignore = $(this).find(':selected').attr('data-ignore');
+        if (typeof ignore === typeof undefined) {
+            $('#single_select_f69b7b0e6729fe18').submit();
+        }
+    });
+});
+;
+
+require(['theme_boost/loader']);
+require(['theme_boost/drawer'], function(mod) {
+    mod.init();
+});
+;
+require(["core/notification"], function(amd) { amd.init(177768, []); });;
+require(["core/log"], function(amd) { amd.setConfig({"level":"warn"}); });
+});
+//]]>
+</script>
+<script type="text/javascript">
+//<![CDATA[
+M.str = {"moodle":{"lastmodified":"Poslednja izmena","name":"Ime","error":"Gre\u0161ka","info":"Informacija","yes":"Da","no":"Ne","ok":"OK","collapseall":"Skupi sve","expandall":"Pro\u0161iri sve","cancel":"Otka\u017ei","confirm":"Potvrdi","areyousure":"Da li ste sigurni?","closebuttontitle":"Zatvori","unknownerror":"Nepoznata gre\u0161ka"},"repository":{"type":"Tip","size":"Veli\u010dina","invalidjson":"Neispravan JSON string","nofilesattached":"Nema prilo\u017eenih datoteka","filepicker":"Bira\u010d datoteke","logout":"Odjava","nofilesavailable":"Nema raspolo\u017eivih datoteka","norepositoriesavailable":"Na\u017ealost, nijedan od va\u0161ih trenutnih repozitorujuma ne mo\u017ee da isporu\u010di datoteke u tra\u017eenom formatu.","fileexistsdialogheader":"Datoteka postoji","fileexistsdialog_editor":"Datoteka istog naziva je ve\u0107 prilo\u017eena uz tekst koji ure\u0111ujete.","fileexistsdialog_filemanager":"Datoteka sa tim imenom ve\u0107 je u prilogu","renameto":"Promeni naziv u \"{$a}\"","referencesexist":"Postoji {$a} alijas\/a (pre\u010dica\/e ka datotekama) koje koriste ovu datoteku kao izvor","select":"Izaberi"},"admin":{"confirmdeletecomments":"Obrisa\u0107ete komentare. Da li ste sigurni?","confirmation":"Potvrda"}};
+//]]>
+</script>
+<script type="text/javascript">
+//<![CDATA[
+(function() {Y.use("moodle-filter_glossary-autolinker",function() {M.filter_glossary.init_filter_autolinking({"courseid":0});
+});
+Y.use("moodle-filter_mathjaxloader-loader",function() {M.filter_mathjaxloader.configure({"mathjaxconfig":"\n\nMathJax.Hub.Config({\n    config: [\"Accessible.js\", \"Safe.js\"],\n    errorSettings: { message: [\"!\"] },\n    skipStartupTypeset: true,\n    messageStyle: \"none\"\n});\n","lang":"en"});
+});
+Y.use("moodle-course-categoryexpander",function() {Y.Moodle.course.categoryexpander.init();
+});
+M.util.help_popups.setup(Y);
+ M.util.js_pending('random69b7b0e6729fe20'); Y.on('domready', function() { M.util.js_complete("init");  M.util.js_complete('random69b7b0e6729fe20'); });
+})();
+//]]>
+</script>
+
+    </div>
+</footer>
+
+</body>
+</html>.����p           i���IG       n    O^partitionKey=%28https%2Cbg.ac.rs%29,:https://elearning.rcub.bg.ac.rs/moodle/course/index.php?categoryid=156/ strongly-framed 1 security-info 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 request-method GET response-head HTTP/1.1 200 OK
+Date: Mon, 16 Mar 2026 07:27:34 GMT
+Server: Apache/2.4.6 (CentOS) OpenSSL/1.0.2k-fips PHP/7.1.33
+X-Powered-By: PHP/7.1.33
+Cache-Control: private, pre-check=0, post-check=0, max-age=0, no-transform
+Pragma: no-cache
+Content-Language: sr-lt
+Content-Script-Type: text/javascript
+Content-Style-Type: text/css
+X-UA-Compatible: IE=edge
+Accept-Ranges: none
+X-Frame-Options: sameorigin
+Content-Type: text/html; charset=utf-8
+ original-response-headers Date: Mon, 16 Mar 2026 07:27:34 GMT
+Server: Apache/2.4.6 (CentOS) OpenSSL/1.0.2k-fips PHP/7.1.33
+X-Powered-By: PHP/7.1.33
+Expires: 
+Cache-Control: private, pre-check=0, post-check=0, max-age=0, no-transform
+Pragma: no-cache
+Content-Language: sr-lt
+Content-Script-Type: text/javascript
+Content-Style-Type: text/css
+X-UA-Compatible: IE=edge
+Accept-Ranges: none
+X-Frame-Options: sameorigin
+Keep-Alive: timeout=15, max=84
+Connection: Keep-Alive
+Transfer-Encoding: chunked
+Content-Type: text/html; charset=utf-8
+ ctid 1   ��

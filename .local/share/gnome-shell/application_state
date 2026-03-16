@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.Nautilus.desktop" score="0" last-seen="1773318435"/>
+    <application id="gnome-initial-setup.desktop" score="0" last-seen="1773302357"/>
+    <application id="firefox_firefox.desktop" score="179" last-seen="1773647634"/>
+    <application id="org.gnome.Terminal.desktop" score="1460" last-seen="1773647639"/>
+    <application id="libreoffice-writer.desktop" score="2" last-seen="1773647640"/>
+    <application id="libreoffice-startcenter.desktop" score="0" last-seen="1773646086"/>
+    <application id="update-manager.desktop" score="917" last-seen="1773308846"/>
+  </context>
+</application-state>
